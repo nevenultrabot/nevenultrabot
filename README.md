@@ -1,4 +1,4 @@
-# Neven Čobanov · kone 🎮
+# Neven Čobanov · kone 
 
 **Web designer turned full stack developer from Novi Sad.**
 I build working apps that solve real problems, and I use AI as a tool to get there faster.
